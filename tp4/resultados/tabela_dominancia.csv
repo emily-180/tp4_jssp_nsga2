@@ -1,0 +1,12 @@
+Solucao,Makespan,Atraso ponderado,Dominada?
+S1,55,153,Não
+S2,56,149,Não
+S3,57,113,Não
+D1,57,123,"Sim, por S3"
+S4,58,104,Não
+S5,59,85,Não
+D2,60,95,"Sim, por S5"
+D3,63,91,"Sim, por S5"
+S6,64,58,Não
+D4,65,65,"Sim, por S6"
+D5,68,69,"Sim, por S6"
